@@ -1,6 +1,6 @@
 # OSPREY Migration Stopover Analysis
 
-Automated detection of stopover sites used by ospreys (_Pandion haliaetus_) during fall and spring migration, reanalyzing a legacy Movebank satellite telemetry dataset (Martell & Douglas, 1995–2002).
+Automated detection of stopover sites used by ospreys (_Pandion haliaetus_) during fall migration, reanalyzing a legacy Movebank satellite telemetry dataset (Martell & Douglas, 1995–2002).
 
 ---
 
